@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# OS
+.DS_Store
+.vscode/
+.idea/
+
+# Generated outputs
+metrics.json
